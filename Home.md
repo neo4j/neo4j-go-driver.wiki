@@ -6,7 +6,7 @@ Welcome to the neo4j-go-driver wiki!
 ### Driver 1.8
 [Changelog](https://github.com/neo4j/neo4j-go-driver/wiki/1.8-changelog)
 
-[Driver Docs](https://neo4j.com/docs/driver-manual/1.7/)
+[Driver Docs (same manual as 1.7)](https://neo4j.com/docs/driver-manual/1.7/)
 
 ### Driver 1.7
 [Changelog](https://github.com/neo4j/neo4j-go-driver/wiki/1.7-changelog)
