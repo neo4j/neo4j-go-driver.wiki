@@ -3,6 +3,9 @@ Welcome to the neo4j-go-driver wiki!
 
 [Recent releases](https://github.com/neo4j/neo4j-go-driver/releases)  
 
+### Driver 5.x
+[Changelog](https://github.com/neo4j/neo4j-go-driver/wiki/5.x-changelog)
+
 ### Driver 4.x
 [Changelog](https://github.com/neo4j/neo4j-go-driver/wiki/4.x-changelog)
 
